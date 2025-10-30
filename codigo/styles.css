@@ -1,0 +1,41 @@
+.body{
+  margin:0px;
+  padding:0px;
+  margin:0px;  
+}
+
+nav{
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+
+a{
+  text-decoration: none;
+  color:#141414;
+  display:block;
+}
+ul.menu_itens{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.menu_navegacao{  
+  display:block;
+}
+
+.conteudo_apresentacao{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.foto_perfil{
+  display: flex;
+  height: 300px;
+  margin-left:  30px;
+}
+.formacao{
+  background-color: #141414;
+}
+footer{
+  background-color: #000;
+}
